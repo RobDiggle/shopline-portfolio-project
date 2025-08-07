@@ -1,0 +1,501 @@
+product_id,product_name,category,price
+P00001,Home Desk,Home,791.01
+P00002,Fitness Resistance Bands,Fitness,378.04
+P00003,Home Coffee Table,Home,8.02
+P00004,Clothing Sneakers,Clothing,265.25
+P00005,Electronics Monitor,Electronics,180.01
+P00006,Clothing Jeans,Clothing,676.38
+P00007,Home Desk,Home,920.33
+P00008,Books Biography,Books,323.56
+P00009,Electronics Laptop,Electronics,1408.89
+P00010,Books History Text,Books,14.99
+P00011,Fitness Treadmill,Fitness,1159.59
+P00012,Home Desk,Home,939.68
+P00013,Fitness Yoga Mat,Fitness,-1.0
+P00014,Home Desk,Home,80.48
+P00015,Books Cookbook,Books,943.09
+P00016,Home Curtains,Home,581.49
+P00017,Home Chair,Home,1404.72
+P00018,Clothing Jacket,Clothing,815.28
+P00019,Clothing T-Shirt,Clothing,1409.78
+P00020,Clothing T-Shirt,Clothing,334.62
+P00021,Home Chair,Home,1089.96
+P00022,Electronics Laptop,Electronics,927.79
+P00023,Fitness Dumbbells,Fitness,1110.42
+P00024,Books Sci-Fi Book,Books,325.93
+P00025,Home Curtains,Home,999.17
+P00026,Electronics Laptop,Electronics,749.57
+P00027,Fitness Dumbbells,Fitness,1115.52
+P00028,Fitness Treadmill,Fitness,493.93
+P00029,Books Cookbook,Books,1335.64
+P00030,Clothing Sneakers,Clothing,131.03
+P00031,Home Desk,Home,1211.75
+P00032,Electronics Smartphone,Electronics,-1.0
+P00033,Electronics Smartphone,Electronics,1226.79
+P00034,Books Cookbook,Books,771.53
+P00035,Books History Text,Books,660.39
+P00036,Home Chair,Home,1494.41
+P00037,Fitness Yoga Mat,Fitness,347.61
+P00038,Home Curtains,Home,822.58
+P00039,Home Lamp,Home,1007.66
+P00040,Clothing Cap,Clothing,-1.0
+P00041,Fitness Treadmill,Fitness,310.02
+P00042,Electronics Smartphone,Electronics,982.72
+P00043,Fitness Dumbbells,Fitness,1228.46
+P00044,Fitness Resistance Bands,Fitness,79.78
+P00045,Electronics Monitor,Electronics,1367.72
+P00046,Home Curtains,Home,49.11
+P00047,Fitness Resistance Bands,Fitness,537.18
+P00048,Home Desk,Home,28.64
+P00049,Fitness Resistance Bands,Fitness,120.33
+P00050,Fitness Foam Roller,Fitness,1367.2
+P00051,Home Chair,Home,535.52
+P00052,Clothing Jacket,Clothing,640.03
+P00053,Fitness Foam Roller,Fitness,326.94
+P00054,Books History Text,Books,897.66
+P00055,Electronics Monitor,Electronics,894.23
+P00056,Electronics Headphones,Electronics,561.44
+P00057,Home Lamp,Home,502.89
+P00058,Fitness Treadmill,Fitness,1328.02
+P00059,Fitness Treadmill,Fitness,578.01
+P00060,Books Biography,Books,742.78
+P00061,Electronics Headphones,Electronics,428.54
+P00062,Clothing Sneakers,Clothing,1181.22
+P00063,Fitness Yoga Mat,Fitness,599.18
+P00064,Electronics Speaker,Electronics,772.85
+P00065,Clothing Jeans,Clothing,383.77
+P00066,Electronics Speaker,Electronics,1481.55
+P00067,Books Sci-Fi Book,Books,440.79
+P00068,Fitness Treadmill,Fitness,1157.26
+P00069,Clothing Jeans,Clothing,644.11
+P00070,Home Desk,Home,313.3
+P00071,Books Biography,Books,1200.58
+P00072,Misc Generic Product,,503.74
+P00073,Electronics Smartphone,Electronics,1298.46
+P00074,Home Desk,Home,1373.31
+P00075,Clothing Cap,Clothing,1290.44
+P00076,Fitness Yoga Mat,Fitness,57.34
+P00077,Home Curtains,Home,1182.12
+P00078,Electronics Speaker,Electronics,619.95
+P00079,Books History Text,Books,1311.22
+P00080,Books Biography,Books,958.74
+P00081,Electronics Headphones,Electronics,1251.3
+P00082,Fitness Foam Roller,Fitness,-1.0
+P00083,Electronics Speaker,Electronics,804.86
+P00084,Home Chair,Home,220.86
+P00085,Home Chair,Home,1177.06
+P00086,Books Mystery Novel,Books,631.99
+P00087,Clothing T-Shirt,Clothing,752.62
+P00088,Fitness Resistance Bands,Fitness,1178.72
+P00089,Books Sci-Fi Book,Books,900.27
+P00090,Books History Text,Books,305.64
+P00091,Books Biography,Books,887.4
+P00092,Books Sci-Fi Book,Books,614.41
+P00093,Electronics Monitor,Electronics,706.94
+P00094,Clothing Jacket,Clothing,47.33
+P00095,Fitness Treadmill,Fitness,318.99
+P00096,Electronics Laptop,Electronics,425.15
+P00097,Books Mystery Novel,Books,1070.88
+P00098,Misc Generic Product,,22.18
+P00099,Electronics Laptop,Electronics,616.12
+P00100,Books Cookbook,Books,1386.42
+P00101,Home Curtains,Home,172.26
+P00102,Home Desk,Home,777.05
+P00103,Electronics Smartphone,Electronics,1180.85
+P00104,Electronics Laptop,Electronics,1414.08
+P00105,Books Sci-Fi Book,Books,1121.43
+P00106,Fitness Dumbbells,Fitness,1082.25
+P00107,Books Mystery Novel,Books,1240.6
+P00108,Home Lamp,Home,672.07
+P00109,Electronics Speaker,Electronics,1209.74
+P00110,Books Sci-Fi Book,Books,16.91
+P00111,Clothing Cap,Clothing,1387.22
+P00112,Fitness Dumbbells,Fitness,667.74
+P00113,Fitness Resistance Bands,Fitness,832.3
+P00114,Books Mystery Novel,Books,386.05
+P00115,Fitness Yoga Mat,Fitness,1115.08
+P00116,Electronics Speaker,Electronics,119.57
+P00117,Books Biography,Books,1309.59
+P00118,Clothing Cap,Clothing,1243.03
+P00119,Fitness Dumbbells,Fitness,328.01
+P00120,Clothing Jeans,Clothing,1214.94
+P00121,Books Mystery Novel,Books,1180.6
+P00122,Fitness Foam Roller,Fitness,950.16
+P00123,Electronics Speaker,Electronics,563.41
+P00124,Clothing Jeans,Clothing,410.89
+P00125,Books Mystery Novel,Books,351.52
+P00126,Home Desk,Home,481.32
+P00127,Clothing Jeans,Clothing,1355.82
+P00128,Clothing Jeans,Clothing,121.07
+P00129,Electronics Monitor,Electronics,1244.16
+P00130,Fitness Yoga Mat,Fitness,526.59
+P00131,Home Coffee Table,Home,784.79
+P00132,Electronics Speaker,Electronics,1192.76
+P00133,Clothing Jacket,Clothing,1327.14
+P00134,Clothing Jeans,Clothing,520.45
+P00135,Electronics Smartphone,Electronics,695.46
+P00136,Home Coffee Table,Home,624.7
+P00137,Clothing Jeans,Clothing,24.81
+P00138,Clothing Cap,Clothing,447.43
+P00139,Books History Text,Books,691.49
+P00140,Clothing T-Shirt,Clothing,619.58
+P00141,Books History Text,Books,1084.28
+P00142,Home Coffee Table,Home,580.28
+P00143,Home Curtains,Home,736.62
+P00144,Books Biography,Books,647.26
+P00145,Home Desk,Home,1112.24
+P00146,Fitness Yoga Mat,Fitness,1295.14
+P00147,Books History Text,Books,800.17
+P00148,Home Coffee Table,Home,-1.0
+P00149,Fitness Resistance Bands,Fitness,448.7
+P00150,Books Sci-Fi Book,Books,814.35
+P00151,Clothing Jacket,Clothing,521.12
+P00152,Clothing Jacket,Clothing,624.23
+P00153,Electronics Laptop,Electronics,1099.96
+P00154,Fitness Foam Roller,Fitness,1323.09
+P00155,Books Mystery Novel,Books,186.64
+P00156,Fitness Yoga Mat,Fitness,953.79
+P00157,Books Biography,Books,875.3
+P00158,Home Lamp,Home,182.03
+P00159,Electronics Headphones,Electronics,321.78
+P00160,Books History Text,Books,469.95
+P00161,Home Curtains,Home,254.56
+P00162,Misc Generic Product,,369.38
+P00163,Clothing Sneakers,Clothing,405.06
+P00164,Home Coffee Table,Home,506.83
+P00165,Books History Text,Books,1125.34
+P00166,Books Sci-Fi Book,Books,860.01
+P00167,Home Curtains,Home,1479.44
+P00168,Books Biography,Books,625.03
+P00169,Clothing T-Shirt,Clothing,1132.03
+P00170,Books Biography,Books,1307.85
+P00171,Books Biography,Books,1020.07
+P00172,Fitness Yoga Mat,Fitness,620.74
+P00173,Fitness Dumbbells,Fitness,1131.62
+P00174,Clothing Jacket,Clothing,309.48
+P00175,Clothing Jacket,Clothing,494.69
+P00176,Misc Generic Product,,822.29
+P00177,Home Chair,Home,865.24
+P00178,Fitness Foam Roller,Fitness,38.1
+P00179,Electronics Laptop,Electronics,1417.95
+P00180,Books Cookbook,Books,1046.46
+P00181,Fitness Resistance Bands,Fitness,746.08
+P00182,Fitness Treadmill,Fitness,1400.03
+P00183,Clothing Sneakers,Clothing,661.45
+P00184,Books Cookbook,Books,1470.75
+P00185,Home Coffee Table,Home,770.87
+P00186,Electronics Smartphone,Electronics,175.86
+P00187,Books Cookbook,Books,1148.38
+P00188,Books Cookbook,Books,1019.95
+P00189,Fitness Dumbbells,Fitness,1160.62
+P00190,Home Curtains,Home,1427.41
+P00191,Clothing T-Shirt,Clothing,1165.85
+P00192,Electronics Speaker,Electronics,918.95
+P00193,Home Desk,Home,1286.68
+P00194,Clothing Jeans,Clothing,1011.5
+P00195,Books History Text,Books,615.14
+P00196,Clothing Sneakers,Clothing,1329.0
+P00197,Fitness Foam Roller,Fitness,336.74
+P00198,Misc Generic Product,,1073.39
+P00199,Books Sci-Fi Book,Books,1322.94
+P00200,Fitness Dumbbells,Fitness,1098.32
+P00201,Books Mystery Novel,Books,1047.43
+P00202,Home Curtains,Home,1130.19
+P00203,Electronics Monitor,Electronics,700.26
+P00204,Home Curtains,Home,1311.89
+P00205,Home Chair,Home,309.14
+P00206,Fitness Resistance Bands,Fitness,195.44
+P00207,Home Lamp,Home,431.84
+P00208,Fitness Dumbbells,Fitness,799.71
+P00209,Books Cookbook,Books,768.29
+P00210,Electronics Laptop,Electronics,1231.8
+P00211,Misc Generic Product,,609.83
+P00212,Home Desk,Home,729.09
+P00213,Clothing T-Shirt,Clothing,24.98
+P00214,Books Mystery Novel,Books,617.56
+P00215,Electronics Smartphone,Electronics,973.42
+P00216,Books Mystery Novel,Books,28.18
+P00217,Home Lamp,Home,424.92
+P00218,Home Lamp,Home,-1.0
+P00219,Misc Generic Product,,-1.0
+P00220,Home Desk,Home,721.49
+P00221,Clothing Jeans,Clothing,276.68
+P00222,Home Coffee Table,Home,1115.91
+P00223,Fitness Resistance Bands,Fitness,1272.65
+P00224,Electronics Smartphone,Electronics,820.65
+P00225,Clothing Sneakers,Clothing,1472.65
+P00226,Electronics Speaker,Electronics,678.47
+P00227,Electronics Smartphone,Electronics,772.49
+P00228,Fitness Dumbbells,Fitness,1483.88
+P00229,Books Biography,Books,351.16
+P00230,Clothing Jacket,Clothing,1414.11
+P00231,Books Sci-Fi Book,Books,69.04
+P00232,Clothing T-Shirt,Clothing,672.35
+P00233,Misc Generic Product,,109.66
+P00234,Misc Generic Product,,1095.21
+P00235,Clothing Jeans,Clothing,914.57
+P00236,Fitness Resistance Bands,Fitness,1061.42
+P00237,Books Biography,Books,564.85
+P00238,Clothing Cap,Clothing,557.38
+P00239,Clothing T-Shirt,Clothing,72.75
+P00240,Home Desk,Home,528.17
+P00241,Books Sci-Fi Book,Books,1394.29
+P00242,Misc Generic Product,,571.94
+P00243,Books Biography,Books,1247.89
+P00244,Fitness Treadmill,Fitness,1264.28
+P00245,Books Biography,Books,563.0
+P00246,Fitness Foam Roller,Fitness,949.82
+P00247,Books Cookbook,Books,147.58
+P00248,Clothing Sneakers,Clothing,160.0
+P00249,Home Chair,Home,77.74
+P00250,Fitness Yoga Mat,Fitness,873.62
+P00251,Electronics Laptop,Electronics,641.98
+P00252,Fitness Treadmill,Fitness,824.31
+P00253,Electronics Headphones,Electronics,784.0
+P00254,Home Curtains,Home,528.55
+P00255,Fitness Dumbbells,Fitness,1017.82
+P00256,Clothing Cap,Clothing,1138.96
+P00257,Clothing Jeans,Clothing,26.87
+P00258,Home Desk,Home,314.83
+P00259,Fitness Treadmill,Fitness,1071.29
+P00260,Electronics Monitor,Electronics,583.0
+P00261,Fitness Dumbbells,Fitness,995.41
+P00262,Electronics Monitor,Electronics,523.71
+P00263,Misc Generic Product,,589.18
+P00264,Misc Generic Product,,242.22
+P00265,Home Curtains,Home,391.06
+P00266,Home Chair,Home,910.09
+P00267,Home Chair,Home,652.58
+P00268,Books Cookbook,Books,1162.58
+P00269,Electronics Monitor,Electronics,1279.61
+P00270,Electronics Smartphone,Electronics,814.76
+P00271,Electronics Speaker,Electronics,1138.61
+P00272,Home Coffee Table,Home,463.82
+P00273,Clothing Jacket,Clothing,625.38
+P00274,Books Sci-Fi Book,Books,1070.6
+P00275,Misc Generic Product,,582.39
+P00276,Clothing Jeans,Clothing,884.81
+P00277,Home Chair,Home,282.13
+P00278,Home Desk,Home,901.66
+P00279,Fitness Treadmill,Fitness,1292.96
+P00280,Fitness Foam Roller,Fitness,1303.62
+P00281,Fitness Yoga Mat,Fitness,1087.89
+P00282,Misc Generic Product,,1119.9
+P00283,Electronics Smartphone,Electronics,839.1
+P00284,Fitness Foam Roller,Fitness,879.08
+P00285,Books History Text,Books,204.81
+P00286,Clothing T-Shirt,Clothing,668.57
+P00287,Misc Generic Product,,678.91
+P00288,Electronics Speaker,Electronics,1437.95
+P00289,Books Biography,Books,649.47
+P00290,Clothing Jacket,Clothing,826.27
+P00291,Home Desk,Home,802.21
+P00292,Books Sci-Fi Book,Books,956.96
+P00293,Home Lamp,Home,1123.61
+P00294,Home Coffee Table,Home,341.44
+P00295,Clothing Jacket,Clothing,795.44
+P00296,Fitness Resistance Bands,Fitness,1239.75
+P00297,Electronics Monitor,Electronics,697.36
+P00298,Home Coffee Table,Home,421.29
+P00299,Fitness Yoga Mat,Fitness,983.79
+P00300,Fitness Treadmill,Fitness,1236.53
+P00301,Home Desk,Home,99.39
+P00302,Books History Text,Books,1166.3
+P00303,Fitness Foam Roller,Fitness,1233.36
+P00304,Fitness Treadmill,Fitness,694.98
+P00305,Home Desk,Home,1475.04
+P00306,Clothing Cap,Clothing,1181.13
+P00307,Clothing Cap,Clothing,1161.63
+P00308,Clothing T-Shirt,Clothing,1123.02
+P00309,Home Chair,Home,230.16
+P00310,Electronics Monitor,Electronics,329.76
+P00311,Books Sci-Fi Book,Books,698.67
+P00312,Clothing Sneakers,Clothing,399.69
+P00313,Clothing T-Shirt,Clothing,625.79
+P00314,Fitness Resistance Bands,Fitness,1333.25
+P00315,Home Curtains,Home,1237.37
+P00316,Electronics Speaker,Electronics,946.91
+P00317,Fitness Treadmill,Fitness,1287.89
+P00318,Electronics Monitor,Electronics,1176.74
+P00319,Books Cookbook,Books,646.33
+P00320,Books Sci-Fi Book,Books,305.59
+P00321,Clothing Sneakers,Clothing,773.73
+P00322,Fitness Yoga Mat,Fitness,1105.66
+P00323,Home Chair,Home,657.45
+P00324,Home Desk,Home,1001.82
+P00325,Electronics Monitor,Electronics,146.02
+P00326,Clothing Sneakers,Clothing,1123.27
+P00327,Fitness Dumbbells,Fitness,1220.01
+P00328,Clothing Jacket,Clothing,1061.72
+P00329,Home Lamp,Home,1451.06
+P00330,Home Curtains,Home,1240.84
+P00331,Home Lamp,Home,1355.13
+P00332,Electronics Headphones,Electronics,1400.69
+P00333,Clothing Cap,Clothing,1203.02
+P00334,Books Biography,Books,1013.02
+P00335,Clothing Jeans,Clothing,13.55
+P00336,Clothing T-Shirt,Clothing,701.41
+P00337,Electronics Laptop,Electronics,-1.0
+P00338,Home Curtains,Home,459.53
+P00339,Fitness Yoga Mat,Fitness,480.57
+P00340,Electronics Headphones,Electronics,1441.93
+P00341,Electronics Smartphone,Electronics,1338.11
+P00342,Clothing Cap,Clothing,1274.52
+P00343,Books Sci-Fi Book,Books,611.99
+P00344,Books Mystery Novel,Books,25.48
+P00345,Home Chair,Home,124.93
+P00346,Books History Text,Books,471.73
+P00347,Books Sci-Fi Book,Books,28.54
+P00348,Fitness Resistance Bands,Fitness,30.64
+P00349,Fitness Dumbbells,Fitness,1375.32
+P00350,Clothing Cap,Clothing,1060.71
+P00351,Clothing T-Shirt,Clothing,466.89
+P00352,Electronics Smartphone,Electronics,203.3
+P00353,Clothing Cap,Clothing,769.9
+P00354,Misc Generic Product,,12.99
+P00355,Home Curtains,Home,1407.93
+P00356,Clothing Jeans,Clothing,625.15
+P00357,Books Biography,Books,606.49
+P00358,Home Chair,Home,588.94
+P00359,Electronics Laptop,Electronics,108.65
+P00360,Clothing T-Shirt,Clothing,959.29
+P00361,Home Desk,Home,1100.84
+P00362,Books Cookbook,Books,1015.81
+P00363,Electronics Headphones,Electronics,211.96
+P00364,Clothing Sneakers,Clothing,870.37
+P00365,Home Coffee Table,Home,856.38
+P00366,Clothing Cap,Clothing,1303.27
+P00367,Books Sci-Fi Book,Books,571.8
+P00368,Home Curtains,Home,560.37
+P00369,Clothing Sneakers,Clothing,929.7
+P00370,Fitness Foam Roller,Fitness,951.44
+P00371,Books Sci-Fi Book,Books,706.58
+P00372,Electronics Smartphone,Electronics,667.37
+P00373,Home Coffee Table,Home,743.75
+P00374,Books Sci-Fi Book,Books,1292.26
+P00375,Books Cookbook,Books,694.44
+P00376,Electronics Smartphone,Electronics,1410.2
+P00377,Misc Generic Product,,758.49
+P00378,Home Curtains,Home,1424.06
+P00379,Electronics Speaker,Electronics,1250.08
+P00380,Electronics Monitor,Electronics,546.83
+P00381,Electronics Smartphone,Electronics,1296.14
+P00382,Fitness Foam Roller,Fitness,169.54
+P00383,Electronics Monitor,Electronics,1387.95
+P00384,Electronics Laptop,Electronics,949.31
+P00385,Fitness Foam Roller,Fitness,86.31
+P00386,Clothing T-Shirt,Clothing,968.16
+P00387,Electronics Speaker,Electronics,1461.5
+P00388,Electronics Laptop,Electronics,109.35
+P00389,Electronics Laptop,Electronics,834.26
+P00390,Clothing T-Shirt,Clothing,1122.95
+P00391,Books Biography,Books,1216.34
+P00392,Electronics Monitor,Electronics,623.67
+P00393,Electronics Monitor,Electronics,-1.0
+P00394,Books Biography,Books,68.3
+P00395,Books Sci-Fi Book,Books,871.69
+P00396,Home Coffee Table,Home,682.1
+P00397,Home Coffee Table,Home,1423.37
+P00398,Clothing Cap,Clothing,95.6
+P00399,Home Curtains,Home,1029.67
+P00400,Home Curtains,Home,42.32
+P00401,Clothing Sneakers,Clothing,261.29
+P00402,Fitness Foam Roller,Fitness,683.1
+P00403,Electronics Headphones,Electronics,685.03
+P00404,Books History Text,Books,1030.12
+P00405,Electronics Headphones,Electronics,1365.77
+P00406,Books Mystery Novel,Books,960.35
+P00407,Books Mystery Novel,Books,1430.53
+P00408,Fitness Dumbbells,Fitness,1323.02
+P00409,Electronics Smartphone,Electronics,878.83
+P00410,Home Chair,Home,1251.52
+P00411,Home Lamp,Home,965.65
+P00412,Books Biography,Books,122.44
+P00413,Home Chair,Home,1112.14
+P00414,Home Coffee Table,Home,146.89
+P00415,Home Desk,Home,893.15
+P00416,Clothing T-Shirt,Clothing,1055.45
+P00417,Home Desk,Home,104.46
+P00418,Electronics Laptop,Electronics,350.04
+P00419,Misc Generic Product,,1373.93
+P00420,Books Cookbook,Books,926.39
+P00421,Misc Generic Product,,373.2
+P00422,Clothing Cap,Clothing,1037.57
+P00423,Fitness Foam Roller,Fitness,897.18
+P00424,Fitness Dumbbells,Fitness,754.86
+P00425,Books Sci-Fi Book,Books,1464.4
+P00426,Books Biography,Books,1026.76
+P00427,Clothing Sneakers,Clothing,566.28
+P00428,Fitness Treadmill,Fitness,1201.11
+P00429,Home Lamp,Home,1327.45
+P00430,Electronics Laptop,Electronics,192.2
+P00431,Clothing Jeans,Clothing,304.83
+P00432,Fitness Dumbbells,Fitness,328.26
+P00433,Fitness Resistance Bands,Fitness,1038.36
+P00434,Misc Generic Product,,906.54
+P00435,Books Biography,Books,930.39
+P00436,Clothing Jacket,Clothing,1411.46
+P00437,Electronics Monitor,Electronics,1164.99
+P00438,Electronics Headphones,Electronics,196.27
+P00439,Electronics Laptop,Electronics,524.52
+P00440,Clothing Jeans,Clothing,655.91
+P00441,Electronics Headphones,Electronics,596.96
+P00442,Home Coffee Table,Home,1005.62
+P00443,Fitness Foam Roller,Fitness,1338.38
+P00444,Home Curtains,Home,462.55
+P00445,Fitness Resistance Bands,Fitness,830.06
+P00446,Books Cookbook,Books,1185.17
+P00447,Clothing Jeans,Clothing,627.25
+P00448,Clothing Jeans,Clothing,256.34
+P00449,Electronics Headphones,Electronics,715.05
+P00450,Clothing Jacket,Clothing,87.56
+P00451,Books Biography,Books,1413.86
+P00452,Electronics Smartphone,Electronics,116.86
+P00453,Clothing Jacket,Clothing,660.49
+P00454,Clothing Cap,Clothing,797.17
+P00455,Misc Generic Product,,1478.03
+P00456,Books Mystery Novel,Books,253.2
+P00457,Books Mystery Novel,Books,176.08
+P00458,Electronics Laptop,Electronics,18.02
+P00459,Books Biography,Books,237.58
+P00460,Books History Text,Books,314.87
+P00461,Books History Text,Books,947.72
+P00462,Misc Generic Product,,333.46
+P00463,Clothing Cap,Clothing,35.68
+P00464,Fitness Resistance Bands,Fitness,1240.79
+P00465,Fitness Foam Roller,Fitness,551.57
+P00466,Electronics Laptop,Electronics,533.78
+P00467,Home Chair,Home,457.21
+P00468,Misc Generic Product,,1463.18
+P00469,Electronics Speaker,Electronics,-1.0
+P00470,Home Coffee Table,Home,1347.87
+P00471,Misc Generic Product,,1166.32
+P00472,Home Lamp,Home,119.34
+P00473,Electronics Laptop,Electronics,1480.16
+P00474,Home Lamp,Home,410.69
+P00475,Clothing Sneakers,Clothing,152.38
+P00476,Home Coffee Table,Home,1244.82
+P00477,Electronics Laptop,Electronics,1061.48
+P00478,Books Cookbook,Books,927.74
+P00479,Home Lamp,Home,238.19
+P00480,Books Sci-Fi Book,Books,720.35
+P00481,Books History Text,Books,1171.93
+P00482,Home Coffee Table,Home,458.92
+P00483,Books Mystery Novel,Books,470.98
+P00484,Electronics Monitor,Electronics,9.7
+P00485,Home Curtains,Home,265.49
+P00486,Electronics Speaker,Electronics,1313.73
+P00487,Fitness Treadmill,Fitness,665.41
+P00488,Electronics Monitor,Electronics,1476.43
+P00489,Home Curtains,Home,596.58
+P00490,Books Cookbook,Books,1074.2
+P00491,Home Lamp,Home,426.47
+P00492,Electronics Smartphone,Electronics,548.9
+P00493,Home Desk,Home,290.14
+P00494,Books History Text,Books,523.86
+P00495,Books Biography,Books,823.12
+P00496,Clothing Jeans,Clothing,1487.7
+P00497,Home Lamp,Home,997.98
+P00498,Home Desk,Home,302.87
+P00499,Books Biography,Books,72.22
+P00500,Home Curtains,Home,193.9
